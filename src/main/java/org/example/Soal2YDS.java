@@ -2,7 +2,7 @@
 package org.example;
 
 // Mendeklarasikan kelas utama dengan nama Soal2 sesuai nama file
-public class Soal2 {
+public class Soal2YDS {
     // Mendefinisikan titik awal eksekusi program Java
     public static void main(String[] args) {
         // Menyimpan kelima nilai kuis Andi dalam sebuah array bilangan bulat

@@ -2,7 +2,7 @@
 package org.example;
 
 // Mendeklarasikan kelas utama dengan nama Soal3 sesuai nama file
-public class Soal3 {
+public class Soal3YDS {
     // Mendefinisikan method statis untuk menghitung biaya parkir berdasarkan durasi jam
     public static int hitungBiaya(int jam) {
         // Mengembalikan 0 jika durasi parkir tidak positif agar tidak menghasilkan tarif aneh
