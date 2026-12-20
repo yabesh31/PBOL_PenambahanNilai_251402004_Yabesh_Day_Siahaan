@@ -5,7 +5,7 @@ package org.example;
 import java.util.Scanner;
 
 // Mendeklarasikan kelas utama dengan nama Soal1 sesuai nama file
-public class Soal1 {
+public class Soal1YDS {
     // Mendefinisikan titik awal eksekusi program Java
     public static void main(String[] args) {
         // Membuat objek Scanner baru untuk mengambil input dari aliran masukan standar (System.in)
